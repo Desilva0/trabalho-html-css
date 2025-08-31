@@ -1,0 +1,71 @@
+
+/*
+------LIMPAR FORMATAÇÕES------
+*/
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/*
+------FORMATAÇÕES GENÉRICAS------
+*/
+body{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FFFFFF;
+}
+
+h1{
+    color: #6A89A7;
+    font-size: 36px
+}
+
+h2{
+    color: #008080;
+}
+
+/*
+------HEADER------
+*/
+#header{
+    background-color: #CCCCCC;
+    padding: 12px;
+    text-align:center;
+}
+
+#titulo{
+    padding: 8px
+}
+
+#menu a:link, a:visited{
+    color: #ED7B58;
+    padding: 6px 9px;
+}
+
+#menu a:hover{
+    color: black;
+    background: rgb(206, 206, 101);
+    text-decoration: none;
+    border-radius:20px ;
+}
+
+/*
+------CONTÉUDO------
+*/
+#conteudo{
+    width: 900px;
+    margin: 0;
+    padding: 12px;
+}
+
+.botao{
+    width: 80px;
+}
+
+/*
+------FORMATAÇÕES DOS LINKS------
+*/
+a{
+    text-decoration: none;
+}
